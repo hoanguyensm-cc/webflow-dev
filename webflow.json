@@ -1,0 +1,17 @@
+{
+  "library": {
+    "name": "Hoa Nguyen Code Components Demo",
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "description": "",
+    "id": "hoa-nguyen-code-components-demo"
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1773114914097,
+      "version": "1.12.4"
+    }
+  }
+}
